@@ -1,4 +1,4 @@
-# textkit (Day 15) — Text Cleaning & Analysis
+# textkit — Text Cleaning & Analysis
 
 Full NLP preprocessing pipeline with built-in English stopword removal, top-20 word frequencies, Flesch readability estimation, lexicon sentiment scoring, and CSV export.
 
