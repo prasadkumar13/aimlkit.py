@@ -1,4 +1,4 @@
-# numkit (Day 11) — NumPy Speed Lab, Matrix Toolkit & Image-as-Array
+# numkit — NumPy Speed Lab, Matrix Toolkit & Image-as-Array
 
 Demonstrates NumPy vectorization speedups, linear algebra on matrices, and RGB image tensor inspection.
 
