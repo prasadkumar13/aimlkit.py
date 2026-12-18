@@ -1,4 +1,4 @@
-# sqlkit (Day 14) — SQLite Toolkit Over CSVs
+# sqlkit — SQLite Toolkit Over CSVs
 
 Load any CSV into SQLite with automatic column types, run SQL or preset analyses, log query history, and export results to CSV.
 
