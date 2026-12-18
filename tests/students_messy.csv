@@ -1,0 +1,40 @@
+Student Name,Study Hours,Attendance Pct,City ,Stream,School Code,Marks,Passed
+Student_01,1.5,60.0, Bhubaneswar ,CSE,GITA-2026,41.8,No
+Student_02,2.2,65.0,Cuttack,ECE,GITA-2026,47.8,No
+Student_03,,70.0,Puri,AIML,GITA-2026,53.8,No
+Student_04,3.6,75.0,Bhubaneswar,CSE,GITA-2026,59.9,No
+Student_05,4.3,80.0, Cuttack ,ECE,GITA-2026,66.0,Yes
+Student_06,5.0,85.0,Puri,AIML,GITA-2026,72.0,Yes
+Student_07,5.7,90.0,Bhubaneswar,CSE,GITA-2026,78.1,Yes
+Student_08,6.4,,Cuttack,ECE,GITA-2026,84.1,Yes
+Student_09,7.1,60.0, Puri ,AIML,GITA-2026,78.2,Yes
+Student_10,7.8,65.0,Bhubaneswar,CSE,GITA-2026,84.2,Yes
+Student_11,1.5,70.0,Cuttack,ECE,GITA-2026,44.8,No
+Student_12,2.2,75.0,,AIML,GITA-2026,50.8,No
+Student_13,2.9,80.0, Bhubaneswar ,CSE,GITA-2026,56.8,No
+Student_14,3.6,85.0,Cuttack,ECE,GITA-2026,62.9,Yes
+Student_15,4.3,90.0,Puri,AIML,GITA-2026,69.0,Yes
+Student_16,5.0,95.0,Bhubaneswar,CSE,GITA-2026,,Yes
+Student_17,5.7,60.0, Cuttack ,ECE,GITA-2026,69.1,Yes
+Student_18,6.4,65.0,Puri,AIML,GITA-2026,75.1,Yes
+Student_19,7.1,70.0,Bhubaneswar,CSE,GITA-2026,81.2,Yes
+Student_20,7.8,75.0,Cuttack,ECE,GITA-2026,87.2,Yes
+Student_21,1.5,80.0, Puri ,AIML,GITA-2026,47.8,No
+Student_22,2.2,85.0,Bhubaneswar,CSE,GITA-2026,53.8,No
+Student_23,2.9,90.0,Cuttack,,GITA-2026,59.8,No
+Student_24,3.6,95.0,Puri,AIML,GITA-2026,65.9,Yes
+Student_25,4.3,60.0, Bhubaneswar ,CSE,GITA-2026,60.0,No
+Student_26,5.0,65.0,Cuttack,ECE,GITA-2026,66.0,Yes
+Student_27,5.7,70.0,Puri,AIML,GITA-2026,72.1,Yes
+Student_28,6.4,75.0,Bhubaneswar,CSE,GITA-2026,78.1,Yes
+Student_29,7.1,80.0, Cuttack ,ECE,GITA-2026,84.2,Yes
+Student_30,7.8,85.0,Puri,AIML,GITA-2026,90.2,Yes
+Student_31,1.5,90.0,Bhubaneswar,CSE,GITA-2026,50.8,No
+Student_32,2.2,95.0,Cuttack,ECE,GITA-2026,56.8,No
+Student_33,2.9,60.0, Puri ,AIML,GITA-2026,50.8,No
+Student_34,3.6,65.0,Bhubaneswar,CSE,GITA-2026,56.9,No
+Student_35,4.3,70.0,Cuttack,ECE,GITA-2026,63.0,Yes
+Student_36,5.0,75.0,Puri,AIML,GITA-2026,69.0,Yes
+Student_37,5.7,80.0, Bhubaneswar ,CSE,GITA-2026,75.1,Yes
+Student_38,6.4,85.0,Cuttack,ECE,GITA-2026,81.1,Yes
+Student_01,1.5,60.0, Bhubaneswar ,CSE,GITA-2026,41.8,No

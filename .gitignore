@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*cookies*
+.venv/
+venv/
+outputs/
+tests/*_mlready.csv
+tests/train.csv
+tests/test.csv
+tests/charts/
+*/outputs/
+*/cache/
+*/history.txt
