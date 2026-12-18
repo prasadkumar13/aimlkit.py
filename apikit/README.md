@@ -1,4 +1,4 @@
-# apikit (Day 13) — API Client Toolkit
+# apikit — API Client Toolkit
 
 Reusable HTTP JSON client with disk caching, 429/5xx exponential backoff retries, and environment-variable API key safety.
 
