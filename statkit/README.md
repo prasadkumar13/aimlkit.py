@@ -1,4 +1,4 @@
-# statkit (Day 17) — Statistics Toolkit
+# statkit — Statistics Toolkit
 
 Descriptive statistics, IQR outlier detection, skewness normality checks, correlation matrices, and plain-English interpretations.
 
