@@ -1,4 +1,4 @@
-# scrapekit (Day 12) — Respectful Web Scraper to CSV
+# scrapekit — Respectful Web Scraper to CSV
 
 Reusable HTML scraper with built-in politeness (`robots.txt` check, custom `User-Agent`, 1s delay, exponential backoff retries).
 
