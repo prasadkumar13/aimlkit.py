@@ -1,4 +1,4 @@
-# imgkit (Day 16) — Image Processing with Pillow + NumPy
+# imgkit — Image Processing with Pillow + NumPy
 
 Computer-vision preprocessing toolkit supporting single-image transforms, NumPy 2D Sobel edge convolution, and batch folder pipelines.
 
