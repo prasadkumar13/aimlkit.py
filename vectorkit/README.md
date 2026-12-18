@@ -1,4 +1,4 @@
-# vectorkit (Day 19) — Vectors, Cosine Similarity & Mini Embeddings
+# vectorkit — Vectors, Cosine Similarity & Mini Embeddings
 
 Core vector algebra, TF-IDF sentence embeddings via `scikit-learn`, ranked semantic search, and 2D PCA scatter visualization.
 
