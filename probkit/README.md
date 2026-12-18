@@ -1,4 +1,4 @@
-# probkit (Day 18) — Probability Simulator & Bayes Calculator
+# probkit — Probability Simulator & Bayes Calculator
 
 Monte Carlo simulator comparing empirical frequencies against probability theory, plus a Bayes theorem diagnostic calculator and matplotlib chart export.
 
