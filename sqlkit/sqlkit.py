@@ -7,6 +7,7 @@ schemas, runs SQL queries and preset analyses, logs history, and exports CSVs.
 from __future__ import annotations
 
 import argparse
+from contextlib import closing
 from pathlib import Path
 import re
 import sqlite3
@@ -32,15 +33,16 @@ def import_csv_to_sqlite(csv_path: Path, db_path: Path, table_name: str | None =
     """Import a CSV into a SQLite table with inferred types and return (table_name, row_count)."""
     df = pd.read_csv(csv_path)
     tbl = sanitize_identifier(table_name or csv_path.stem)
-    with sqlite3.connect(db_path) as conn:
-        df.to_sql(tbl, conn, if_exists="replace", index=False)
+    with closing(sqlite3.connect(db_path)) as conn:
+        with conn:
+            df.to_sql(tbl, conn, if_exists="replace", index=False)
     return tbl, len(df)
 
 
 def list_tables_and_schemas(db_path: Path) -> dict[str, list[tuple[str, str]]]:
     """Return {table_name: [(col_name, col_type), ...]} for all user tables in db_path."""
     schemas: dict[str, list[tuple[str, str]]] = {}
-    with sqlite3.connect(db_path) as conn:
+    with closing(sqlite3.connect(db_path)) as conn:
         cur = conn.cursor()
         tables = [
             row[0]
@@ -63,14 +65,14 @@ def run_sql_query(
     if history_path is not None:
         with history_path.open("a", encoding="utf-8") as fp:
             fp.write(sql.strip().replace("\n", " ") + "\n")
-    with sqlite3.connect(db_path) as conn:
+    with closing(sqlite3.connect(db_path)) as conn:
         return pd.read_sql_query(sql, conn)
 
 
 def preset_analysis(db_path: Path, table_name: str) -> dict[str, Any]:
     """Run preset diagnostics: row count, nulls per column, and sample top values."""
     tbl = sanitize_identifier(table_name)
-    with sqlite3.connect(db_path) as conn:
+    with closing(sqlite3.connect(db_path)) as conn:
         cols_info = conn.execute(f'PRAGMA table_info("{tbl}")').fetchall()
         col_names = [c[1] for c in cols_info]
         row_count = int(conn.execute(f'SELECT COUNT(*) FROM "{tbl}"').fetchone()[0])
